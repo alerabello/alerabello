@@ -92,17 +92,14 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 ## 📊 GitHub Statistics
 
 ### Contribution Graph
-
 ![](https://github-readme-activity-graph.vercel.app/graph?username=alerabello&theme=tokyo-night)
 
-### GitHub Streak
-
-![](https://streak-stats.demolab.com?user=alerabello&theme=tokyonight)
-
-### Profile Summary
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alerabello&theme=tokyonight)
-
+## 🚀 Tech Stack
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ---
 
 Feel free to contact me for discussions, collaborations, or just to say hello. Let's build incredible things together! 🚀
