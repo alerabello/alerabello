@@ -75,9 +75,7 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 <a href="https://www.credly.com/badges/586ca0fa-145b-4cfe-abbf-198fc30c4a71" title="Migration Ambassador Foundations (Business) 2022"><img src="https://images.credly.com/size/80x80/images/c2a04bd2-62d5-4b12-9188-5280fa77e5d6/image.png" alt="Migration Ambassador Foundations (Business) 2022" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/0d998d0c-b0eb-4df0-ac62-74bd036e572a" title="AWS Certified Cloud Practitioner"><img src="https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/6c09d82e-d755-4cc1-a821-ab85ba2b4fdc" title="AWS Partner: Cloud Economics Essentials - Training Badge"><img src="https://images.credly.com/size/80x80/images/1ba189ae-4afb-4c3b-ae89-f3da3c054f05/blob" alt="AWS Partner: Cloud Economics Essentials - Training Badge" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/c19bb4a4-769b-4803-ab30-6362c64851b0" title="AWS Partner: Technical Accredited - Training Badge"><img src="https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob" alt="AWS Partner: Technical Accredited - Training Badge" width="80" height="80"></a>
-<a href="https://www.credly.com/badges/87186537-75f8-4864-b8b5-3b579d27f901" title="Guardium Data Protection Technical Sales Advanced"><img src="https://images.credly.com/size/80x80/images/8b575ccc-51d1-45d4-a387-a8fa64c5a602/image.png" alt="Guardium Data Protection Technical Sales Advanced" width="80" height="80"></a>
-<!--END_SECTION:badges-->
+<a href="https://www.credly.com/badges/c19bb4a4-769b-4803-ab30-6362c64851b0" title="AWS Partner: Technical Accredited - Training Badge"><img src="https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob" alt="AWS Partner: Technical Accredited - Training Badge" width="80" height="80"></a><!--END_SECTION:badges-->
 
 
 </br>
