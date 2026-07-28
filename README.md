@@ -89,12 +89,20 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 - Container Orchestration (Kubernetes, ECS, Docker)
 - Infrastructure as Code (Terraform, CloudFormation)
 
-## GitHub Stats:
+## 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alerabello&show_icons=true&theme=tokyonight)](https://github.com/alerabello)
-[![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alerabello&theme=tokyonight&layout=compact)](https://github.com/alerabello)
+<p align="center">
+  <a href="https://github.com/alerabello">
+    <img src="https://github-readme-stats.vercel.app/api?username=alerabello&show_icons=true&theme=tokyonight" />
+  </a>
+  <br />
+  <a href="https://github.com/alerabello">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alerabello&layout=compact&theme=tokyonight" />
+  </a>
+</p>
 
-Please feel free to contact me for discussions, collaborations or just to say hello! Let's build incredible things together.😊
+---
+
+Feel free to contact me for discussions, collaborations, or just to say hello. Let's build incredible things together! 🚀
 
 ![](https://komarev.com/ghpvc/?username=alerabello&style=flat-square)
-![](https://hit.yhype.me/github/profile?user_id=42966276)
