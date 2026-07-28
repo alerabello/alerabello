@@ -89,17 +89,19 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 - Container Orchestration (Kubernetes, ECS, Docker)
 - Infrastructure as Code (Terraform, CloudFormation)
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-  <a href="https://github.com/alerabello">
-    <img src="https://github-readme-stats.vercel.app/api?username=alerabello&show_icons=true&theme=tokyonight" />
-  </a>
-  <br />
-  <a href="https://github.com/alerabello">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alerabello&layout=compact&theme=tokyonight" />
-  </a>
-</p>
+### Contribution Graph
+
+![](https://github-readme-activity-graph.vercel.app/graph?username=alerabello&theme=tokyo-night)
+
+### GitHub Streak
+
+![](https://streak-stats.demolab.com?user=alerabello&theme=tokyonight)
+
+### Profile Summary
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alerabello&theme=tokyonight)
 
 ---
 
