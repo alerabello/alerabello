@@ -7,12 +7,14 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        
+
       - name: Update Badges
-        uses: pemtajo/badge-readme@main
-        with:       
+        uses: pemtajo/badge-readme@3.2
+        with:
           CREDLY_USER: alexandrerabello
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

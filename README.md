@@ -50,6 +50,8 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 
 ### 🎓 Certifications
 
+<a href="https://verify.skilljar.com/c/eqy6xdzubzey" title="Claude 101 - Anthropic"><img src="https://img.shields.io/badge/Claude_101-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude 101 - Anthropic Certificate" height="28"></a>
+
 <!--START_SECTION:badges-->
 <a href="https://www.credly.com/badges/2b438866-669d-46e9-b3d9-682bc82d684a" title="AWS Educate Introduction to Generative AI - Training Badge"><img src="https://images.credly.com/size/80x80/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob" alt="AWS Educate Introduction to Generative AI - Training Badge" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/2fdbc335-7e66-4e4d-bce2-3a5e7923d039" title="AWS Cloud Quest: Cloud Practitioner - Training Badge"><img src="https://images.credly.com/size/80x80/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="AWS Cloud Quest: Cloud Practitioner - Training Badge" width="80" height="80"></a>
