@@ -76,6 +76,7 @@ I'm Alexandre Rabello, a dedicated professional in the field of cloud infrastruc
 <a href="https://www.credly.com/badges/0d998d0c-b0eb-4df0-ac62-74bd036e572a" title="AWS Certified Cloud Practitioner"><img src="https://images.credly.com/size/80x80/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/6c09d82e-d755-4cc1-a821-ab85ba2b4fdc" title="AWS Partner: Cloud Economics Essentials - Training Badge"><img src="https://images.credly.com/size/80x80/images/1ba189ae-4afb-4c3b-ae89-f3da3c054f05/blob" alt="AWS Partner: Cloud Economics Essentials - Training Badge" width="80" height="80"></a>
 <a href="https://www.credly.com/badges/c19bb4a4-769b-4803-ab30-6362c64851b0" title="AWS Partner: Technical Accredited - Training Badge"><img src="https://images.credly.com/size/80x80/images/8f006312-3154-45bf-a845-4a043641e83c/blob" alt="AWS Partner: Technical Accredited - Training Badge" width="80" height="80"></a>
+<a href="https://www.credly.com/badges/87186537-75f8-4864-b8b5-3b579d27f901" title="Guardium Data Protection Technical Sales Advanced"><img src="https://images.credly.com/size/80x80/images/b733dff7-097e-45bc-b757-a610fdcf0af2/69e9dadfbecc0c6c0c5e0280.png" alt="Guardium Data Protection Technical Sales Advanced" width="80" height="80"></a>
 <!--END_SECTION:badges-->
 
 
